@@ -133,7 +133,7 @@ def main(argv=None) -> int:
     ap.add_argument("--notices", action="store_true", help="タカラトミーアーツのおしらせ欄も保存する")
     ap.add_argument("--interval", type=float, default=6.5)
     ap.add_argument("--max-requests", type=int, default=600, help="安全上限")
-    ap.add_argument("--user-agent", default="PochiSurvey/1.0 (+https://netaful.jp/)")
+    ap.add_argument("--user-agent", default="GachaPochi/1.0 (+https://gacha.netaful.jp/)")
     args = ap.parse_args(argv)
     if args.interval < 6:
         ap.error("--interval は6秒以上にしてください")
