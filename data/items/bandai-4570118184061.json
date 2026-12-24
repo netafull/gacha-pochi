@@ -1,0 +1,42 @@
+{
+ "id": "bandai-4570118184061",
+ "maker": "bandai",
+ "code": "4570118184061",
+ "jan": "4570118184061",
+ "name": "ドラえもん めじるしアクセサリー vol.3",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118184061000",
+ "price": 300,
+ "category": "ガシャポン",
+ "types": "全6種",
+ "types_count": 6,
+ "age": "15才以上",
+ "detail_on": "2026-12-24",
+ "detail_release_text": "2027年1月 第2週",
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2024-07",
+   "label": "7月第1週より順次",
+   "week": "2024-07-01",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  },
+  {
+   "ym": "2027-01",
+   "label": "1月第2週より順次",
+   "week": "2027-01-04",
+   "tbd": false,
+   "resale": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

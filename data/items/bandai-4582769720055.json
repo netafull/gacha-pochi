@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582769720055",
+ "maker": "bandai",
+ "code": "4582769720055",
+ "jan": "4582769720055",
+ "name": "いきもの大図鑑アドバンス 水生昆虫タガメ",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769720055000",
+ "price": 1500,
+ "category": "プレミアム",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2024-11",
+   "label": "11月第2週より順次",
+   "week": "2024-11-04",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

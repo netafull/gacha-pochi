@@ -1,0 +1,32 @@
+{
+ "id": "tta-Y909436",
+ "maker": "tta",
+ "code": "Y909436",
+ "jan": "4904790909436",
+ "name": "〈BEAMS BOY〉ミニチュアコレクション -リカちゃんコラボレーション-",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909436",
+ "price": 400,
+ "category": null,
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": "2026-12-24",
+ "detail_release_text": "2026年12月（12月7日週発売）",
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-12",
+   "label": "12月7日週発売",
+   "week": "2026-12-07",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

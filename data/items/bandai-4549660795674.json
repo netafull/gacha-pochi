@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4549660795674",
+ "maker": "bandai",
+ "code": "4549660795674",
+ "jan": "4549660795674",
+ "name": "Havaianas（ハワイアナス） サンダルチャーム",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4549660795674000",
+ "price": 400,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2023-06",
+   "label": "6月第4週より順次",
+   "week": "2023-06-19",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

@@ -1,0 +1,42 @@
+{
+ "id": "bandai-4549660786979",
+ "maker": "bandai",
+ "code": "4549660786979",
+ "jan": "4549660786979",
+ "name": "ちいかわ ラバーマグネット2",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4549660786979000",
+ "price": 200,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2023-01",
+   "label": "1月第2週より順次",
+   "week": "2023-01-09",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  },
+  {
+   "ym": "2024-03",
+   "label": "3月第3週より順次",
+   "week": "2024-03-11",
+   "tbd": false,
+   "resale": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582770095050",
+ "maker": "bandai",
+ "code": "4582770095050",
+ "jan": "4582770095050",
+ "name": "鬼滅の刃 まちぼうけ『劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来』02",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582770095050000",
+ "price": 500,
+ "category": "ガシャポン",
+ "types": "全5種",
+ "types_count": 5,
+ "age": "15才以上",
+ "detail_on": "2026-12-24",
+ "detail_release_text": "2026年12月 第3週",
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-12",
+   "label": "12月第3週より順次",
+   "week": "2026-12-14",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

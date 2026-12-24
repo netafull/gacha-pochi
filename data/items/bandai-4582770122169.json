@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582770122169",
+ "maker": "bandai",
+ "code": "4582770122169",
+ "jan": "4582770122169",
+ "name": "【ガシャポンバンダイオフィシャルショップ限定】HG ONE PIECE 01 SPECIAL EDITION",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582770122169000",
+ "price": 500,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-08",
+   "label": "8月第1週より順次",
+   "week": "2026-07-27",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

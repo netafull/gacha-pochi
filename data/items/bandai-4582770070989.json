@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582770070989",
+ "maker": "bandai",
+ "code": "4582770070989",
+ "jan": "4582770070989",
+ "name": "【フラットガシャポン】クレヨンしんちゃん マウスシートコレクション『映画クレヨンしんちゃん ヘンダーランドの大冒険』",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582770070989000",
+ "price": 500,
+ "category": "フラット",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-07",
+   "label": "7月第2週より順次",
+   "week": "2026-07-06",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

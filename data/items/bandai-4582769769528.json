@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582769769528",
+ "maker": "bandai",
+ "code": "4582769769528",
+ "jan": "4582769769528",
+ "name": "クレヨンしんちゃん デスクでおてつだいコレクション",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769769528000",
+ "price": 400,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2025-03",
+   "label": "3月第5週より順次",
+   "week": "2025-03-24",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582769897658",
+ "maker": "bandai",
+ "code": "4582769897658",
+ "jan": "4582769897658",
+ "name": "はしもとみおのウルトラ怪獣彫ってみた。03",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769897658000",
+ "price": 800,
+ "category": "プレミアム",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-06",
+   "label": "6月第3週より順次",
+   "week": "2026-06-15",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": "bandai-4582769809712",
+ "maker": "bandai",
+ "code": "4582769809712",
+ "jan": "4582769809712",
+ "name": "【バンダイナムコアミューズメント限定】ジョジョの奇妙な冒険 カプセルフィギュアコレクション～JOJO WORLD 3 EDITION～",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769809712000",
+ "price": 700,
+ "category": "プレミアム",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2025-04",
+   "label": "4月第3週より順次",
+   "week": "2025-04-14",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  },
+  {
+   "ym": "2025-10",
+   "label": "10月第4週より順次",
+   "week": "2025-10-20",
+   "tbd": false,
+   "resale": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  },
+  {
+   "ym": "2026-09",
+   "label": "9月第3週より順次",
+   "week": "2026-09-14",
+   "tbd": false,
+   "resale": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

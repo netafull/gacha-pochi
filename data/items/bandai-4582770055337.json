@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582770055337",
+ "maker": "bandai",
+ "code": "4582770055337",
+ "jan": "4582770055337",
+ "name": "ナルミヤキャラクターズ あみぐるみフロッキー",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582770055337000",
+ "price": 400,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-10",
+   "label": "10月第3週より順次",
+   "week": "2026-10-12",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

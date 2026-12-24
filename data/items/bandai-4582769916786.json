@@ -1,0 +1,42 @@
+{
+ "id": "bandai-4582769916786",
+ "maker": "bandai",
+ "code": "4582769916786",
+ "jan": "4582769916786",
+ "name": "あつまれ どうぶつの森 カプセルウォータードーム",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769916786000",
+ "price": 400,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2025-07",
+   "label": "7月第1週より順次",
+   "week": "2025-06-30",
+   "tbd": false,
+   "resale": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  },
+  {
+   "ym": "2026-04",
+   "label": "4月第4週より順次",
+   "week": "2026-04-20",
+   "tbd": false,
+   "resale": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

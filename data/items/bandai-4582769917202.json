@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582769917202",
+ "maker": "bandai",
+ "code": "4582769917202",
+ "jan": "4582769917202",
+ "name": "仮面ライダーゼッツ スイング",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769917202000",
+ "price": 300,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2025-10",
+   "label": "10月第2週より順次",
+   "week": "2025-10-06",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

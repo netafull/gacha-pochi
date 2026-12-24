@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.cache/
+
+# 秘密情報
+.env
+.env.*
+!.env.example
+
+# 通知用の実行結果(毎回作り直す)
+data/run_summary.json

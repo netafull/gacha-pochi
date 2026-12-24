@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4570118106094",
+ "maker": "bandai",
+ "code": "4570118106094",
+ "jan": "4570118106094",
+ "name": "【フラットガシャポン】mofusand クリアラバーコースター",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118106094000",
+ "price": 400,
+ "category": "フラット",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2023-10",
+   "label": "10月第4週より順次",
+   "week": "2023-10-23",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

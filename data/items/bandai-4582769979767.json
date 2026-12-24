@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582769979767",
+ "maker": "bandai",
+ "code": "4582769979767",
+ "jan": "4582769979767",
+ "name": "デジモンアドベンチャー： ならぶんです。",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769979767000",
+ "price": 400,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2025-12",
+   "label": "12月第2週より順次",
+   "week": "2025-12-08",
+   "tbd": false,
+   "resale": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

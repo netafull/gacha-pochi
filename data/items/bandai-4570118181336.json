@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4570118181336",
+ "maker": "bandai",
+ "code": "4570118181336",
+ "jan": "4570118181336",
+ "name": "機動戦士ガンダム CAPSULE ACTION シャア専用ザクⅡ",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118181336000",
+ "price": 1500,
+ "category": "プレミアム",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2024-03",
+   "label": "3月第4週より順次",
+   "week": "2024-03-18",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

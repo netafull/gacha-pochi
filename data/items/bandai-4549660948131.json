@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4549660948131",
+ "maker": "bandai",
+ "code": "4549660948131",
+ "jan": "4549660948131",
+ "name": "びっくらたまご スイーツユニコーンタウン",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4549660948131000",
+ "price": 400,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2023-03",
+   "label": "3月第4週より順次",
+   "week": "2023-03-20",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

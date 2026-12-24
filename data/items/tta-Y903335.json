@@ -1,0 +1,32 @@
+{
+ "id": "tta-Y903335",
+ "maker": "tta",
+ "code": "Y903335",
+ "jan": null,
+ "name": "ディズニーキャラクター3 推してねマスコット 推しマス!",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y903335",
+ "price": null,
+ "category": null,
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-05",
+   "label": "5月25日週発売",
+   "week": "2026-05-25",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

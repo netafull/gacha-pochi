@@ -1,0 +1,32 @@
+{
+ "id": "tta-Y098895",
+ "maker": "tta",
+ "code": "Y098895",
+ "jan": null,
+ "name": "パウ・パトロール パウっとつながるマスコット2",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y098895",
+ "price": null,
+ "category": null,
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-03",
+   "label": "3月16日週発売",
+   "week": "2026-03-16",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

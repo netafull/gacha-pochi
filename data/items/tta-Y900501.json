@@ -1,0 +1,32 @@
+{
+ "id": "tta-Y900501",
+ "maker": "tta",
+ "code": "Y900501",
+ "jan": null,
+ "name": "カプセルプラレール きかんしゃトーマス トーマスがマジックで大変身!?編",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y900501",
+ "price": null,
+ "category": null,
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-03",
+   "label": "3月23日週発売",
+   "week": "2026-03-23",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

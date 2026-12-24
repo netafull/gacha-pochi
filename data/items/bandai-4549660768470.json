@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4549660768470",
+ "maker": "bandai",
+ "code": "4549660768470",
+ "jan": "4549660768470",
+ "name": "鬼滅の刃 まちぼうけ",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4549660768470000",
+ "price": 500,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2025-12",
+   "label": "12月第4週より順次",
+   "week": "2025-12-22",
+   "tbd": false,
+   "resale": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

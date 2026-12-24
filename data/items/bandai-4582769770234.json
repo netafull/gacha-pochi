@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582769770234",
+ "maker": "bandai",
+ "code": "4582769770234",
+ "jan": "4582769770234",
+ "name": "From TV animation ONE PIECE ワンピの実 第二十三海戦",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769770234000",
+ "price": 500,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2025-07",
+   "label": "7月第2週より順次",
+   "week": "2025-07-07",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

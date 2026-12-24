@@ -1,0 +1,32 @@
+{
+ "id": "tta-Y085925",
+ "maker": "tta",
+ "code": "Y085925",
+ "jan": null,
+ "name": "ハリー・ポッター ぺたんこマスコット ～ホグワーツ魔法魔術学校～",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y085925",
+ "price": null,
+ "category": null,
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-03",
+   "label": "3月9日週発売",
+   "week": "2026-03-09",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

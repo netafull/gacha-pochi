@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4570118196798",
+ "maker": "bandai",
+ "code": "4570118196798",
+ "jan": "4570118196798",
+ "name": "【フラットガシャポン】最強ガシャステーション特製 僕のヒーローアカデミア クリアファイル2025",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118196798000",
+ "price": 400,
+ "category": "フラット",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2025-12",
+   "label": "12月第1週より順次",
+   "week": "2025-12-01",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}
