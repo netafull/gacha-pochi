@@ -1,0 +1,42 @@
+{
+ "id": "bandai-4570118184122",
+ "maker": "bandai",
+ "code": "4570118184122",
+ "jan": "4570118184122",
+ "name": "【フラットガシャポン】たまごっち クリアラバーコースター",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118184122000",
+ "price": 400,
+ "category": "フラット",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2023-12",
+   "label": "12月第3週より順次",
+   "week": "2023-12-11",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  },
+  {
+   "ym": "2026-11",
+   "label": "11月第1週より順次",
+   "week": "2026-11-02",
+   "tbd": false,
+   "resale": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582769876318",
+ "maker": "bandai",
+ "code": "4582769876318",
+ "jan": "4582769876318",
+ "name": "魔法使いサリー ミニチュアチャームコレクション",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769876318000",
+ "price": 400,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-02",
+   "label": "2月第1週より順次",
+   "week": "2026-02-02",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

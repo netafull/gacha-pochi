@@ -1,0 +1,32 @@
+{
+ "id": "tta-Y088209",
+ "maker": "tta",
+ "code": "Y088209",
+ "jan": null,
+ "name": "あそべる生物フィギュアシリーズ ガチャアクション THE恐竜 太古の支配者",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y088209",
+ "price": null,
+ "category": null,
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2025-04",
+   "label": null,
+   "week": null,
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

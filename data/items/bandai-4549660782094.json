@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4549660782094",
+ "maker": "bandai",
+ "code": "4549660782094",
+ "jan": "4549660782094",
+ "name": "ウマ娘 プリティーダービー ハグコット～出走直前！～4",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4549660782094000",
+ "price": 300,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2023-04",
+   "label": "4月第3週より順次",
+   "week": "2023-04-10",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

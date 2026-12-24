@@ -1,0 +1,42 @@
+{
+ "id": "tta-Y099687",
+ "maker": "tta",
+ "code": "Y099687",
+ "jan": "4904790099687",
+ "name": "ドラえもん つながリングチャーム",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y099687",
+ "price": 300,
+ "category": null,
+ "types": "全4種",
+ "types_count": 4,
+ "age": null,
+ "detail_on": "2026-12-24",
+ "detail_release_text": "2026年3月（3月9日週発売・2026年12月7日週再発売）",
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-03",
+   "label": "3月9日週発売",
+   "week": "2026-03-09",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  },
+  {
+   "ym": "2026-12",
+   "label": "12月7日週発売",
+   "week": "2026-12-07",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

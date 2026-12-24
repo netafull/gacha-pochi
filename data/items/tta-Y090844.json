@@ -1,0 +1,32 @@
+{
+ "id": "tta-Y090844",
+ "maker": "tta",
+ "code": "Y090844",
+ "jan": null,
+ "name": "カプセルプラレール 東西の環状線と通勤電車編",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y090844",
+ "price": null,
+ "category": null,
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2025-04",
+   "label": null,
+   "week": null,
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4570118181824",
+ "maker": "bandai",
+ "code": "4570118181824",
+ "jan": "4570118181824",
+ "name": "名探偵プリキュア！ 名探偵スイング2",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118181824000",
+ "price": 300,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-09",
+   "label": "9月第3週より順次",
+   "week": "2026-09-14",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

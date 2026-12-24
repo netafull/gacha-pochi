@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4570118186362",
+ "maker": "bandai",
+ "code": "4570118186362",
+ "jan": "4570118186362",
+ "name": "RIIZE つまんでつなげてますこっと でらっくす! LITTLE RIIZE ver.",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118186362000",
+ "price": 400,
+ "category": "ガシャポン",
+ "types": "全12種",
+ "types_count": 12,
+ "age": "15才以上",
+ "detail_on": "2026-12-24",
+ "detail_release_text": "2027年2月未定",
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2027-02",
+   "label": "未定",
+   "week": null,
+   "tbd": true,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

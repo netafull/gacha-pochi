@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4570118027535",
+ "maker": "bandai",
+ "code": "4570118027535",
+ "jan": "4570118027535",
+ "name": "超動αウルトラマン6",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118027535000",
+ "price": 800,
+ "category": "プレミアム",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2023-08",
+   "label": "8月第4週より順次",
+   "week": "2023-08-21",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

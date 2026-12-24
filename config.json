@@ -1,0 +1,188 @@
+{
+ "top_title": "ガチャポチ｜ガチャの新作を発売週でまとめて（バンダイ・タカラトミーアーツ）",
+ "site_title": "ガチャポチ",
+ "site_tagline": "バンダイとタカラトミーアーツのガチャ新作を、発売週・税込価格・種類数で一覧する",
+ "site_description": "バンダイ（ガシャポン）とタカラトミーアーツ（ガチャ）の公式発売スケジュールを、発売週・税込価格・全◯種・JAN／品番で一覧できる非公式サイト。今週・来週の新作、週別・月別・メーカー別・価格帯別に探せます。",
+ "site_url": "https://gacha.netaful.jp/",
+ "site_accent": "#D84315",
+ "site_accent_dark": "#FFAB91",
+ "ga_measurement_id": "",
+ "adsense_client_id": "",
+ "adsense_ad_slot": "",
+ "makers": {
+  "bandai": {
+   "name": "バンダイ",
+   "brand": "ガシャポン",
+   "company": "株式会社バンダイ",
+   "source_name": "ガシャポンオフィシャルサイト「発売スケジュール」",
+   "source_url": "https://gashapon.jp/schedule/",
+   "code_label": "JANコード"
+  },
+  "tta": {
+   "name": "タカラトミーアーツ",
+   "brand": "ガチャ",
+   "company": "株式会社タカラトミーアーツ",
+   "source_name": "タカラトミーアーツ「ガチャ発売カレンダー」",
+   "source_url": "https://www.takaratomy-arts.co.jp/items/gacha/calendar/",
+   "code_label": "品番"
+  }
+ },
+ "top_new_days": 7,
+ "top_new_max": 60,
+ "feed_days": 3,
+ "feed_max_items": 20,
+ "price_bands": [
+  {
+   "slug": "200",
+   "label": "200円以下",
+   "min": 0,
+   "max": 200,
+   "note": ""
+  },
+  {
+   "slug": "300",
+   "label": "300円",
+   "min": 201,
+   "max": 300,
+   "note": ""
+  },
+  {
+   "slug": "400",
+   "label": "400円",
+   "min": 301,
+   "max": 400,
+   "note": ""
+  },
+  {
+   "slug": "500",
+   "label": "500円",
+   "min": 401,
+   "max": 500,
+   "note": ""
+  },
+  {
+   "slug": "600",
+   "label": "501円以上",
+   "min": 501,
+   "max": null,
+   "note": "プレミアム等"
+  }
+ ],
+ "crawl": {
+  "user_agent": "GachaPochi/1.0 (+https://gacha.netaful.jp/)",
+  "request_interval": 7,
+  "max_requests": 90,
+  "max_details": 80,
+  "max_detail_fail": 3,
+  "far_month_from_day": 20,
+  "max_month_items": 400,
+  "month_drop_min": 20,
+  "month_drop_ratio": 0.5,
+  "max_parse_fail_ratio": 0.3,
+  "detail_fail_min": 10,
+  "parse_fail_min_items": 10
+ },
+ "related_sites": [
+  {
+   "name": "キャンペーンポチ",
+   "desc": "チェーンのキャンペーン",
+   "url": "https://campaign.netaful.jp/"
+  },
+  {
+   "name": "セールカレンダーポチ",
+   "desc": "通販セールとお得な日",
+   "url": "https://sale.netaful.jp/"
+  },
+  {
+   "name": "電書ポチ",
+   "desc": "Kindle本セール",
+   "url": "https://book.netaful.jp/"
+  },
+  {
+   "name": "家電ポチ",
+   "desc": "ガジェット・家電セール",
+   "url": "https://kaden.netaful.jp/"
+  },
+  {
+   "name": "林檎ポチ",
+   "desc": "Apple整備済製品",
+   "url": "https://apple.netaful.jp/"
+  },
+  {
+   "name": "漫画ポチ",
+   "desc": "Webマンガ横断検索",
+   "url": "https://manga.netaful.jp/"
+  },
+  {
+   "name": "マンガ新刊ポチ",
+   "desc": "コミック新刊の発売日をまとめて",
+   "url": "https://shinkan.netaful.jp/"
+  },
+  {
+   "name": "コンビニポチ",
+   "desc": "コンビニ新商品アーカイブ",
+   "url": "https://conbini.netaful.jp/"
+  },
+  {
+   "name": "ファストフードポチ",
+   "desc": "ファストフード限定メニュー",
+   "url": "https://fastfood.netaful.jp/"
+  },
+  {
+   "name": "カフェポチ",
+   "desc": "カフェの季節限定メニュー",
+   "url": "https://cafe.netaful.jp/"
+  },
+  {
+   "name": "回転寿司ポチ",
+   "desc": "回転寿司の期間限定ネタ",
+   "url": "https://sushi.netaful.jp/"
+  },
+  {
+   "name": "カップ麺ポチ",
+   "desc": "カップ麺の新商品",
+   "url": "https://cupmen.netaful.jp/"
+  },
+  {
+   "name": "ファミレスポチ",
+   "desc": "ファミレスの期間限定フェア",
+   "url": "https://famires.netaful.jp/"
+  },
+  {
+   "name": "ホテルポチ",
+   "desc": "空室ホテルを安い順に検索",
+   "url": "https://hotel.netaful.jp/"
+  },
+  {
+   "name": "温泉宿ポチ",
+   "desc": "温泉地の空室を、すぐ探す",
+   "url": "https://onsen.netaful.jp/"
+  },
+  {
+   "name": "離島宿ポチ",
+   "desc": "島の空室を、すぐ探す",
+   "url": "https://ritou.netaful.jp/"
+  },
+  {
+   "name": "道の駅ポチ",
+   "desc": "道の駅の駐車場と設備",
+   "url": "https://michinoeki.netaful.jp/"
+  },
+  {
+   "name": "新発売ポチ",
+   "desc": "新商品を発売日でまとめて",
+   "url": "https://shinhatsubai.netaful.jp/"
+  },
+  {
+   "name": "ニュースポチ",
+   "desc": "ブログの新着をまとめて",
+   "url": "https://news.netaful.jp/"
+  }
+ ],
+ "about": [
+  "バンダイ（ガシャポン）とタカラトミーアーツ（ガチャ）の公式サイトに載っている発売スケジュールを、発売週・税込価格・種類数・JANコード／品番で記録し、週別・月別・メーカー別・価格帯別・検索で探せるようにしています。",
+  "発売時期は公式の表記どおり「週」単位です（日付は公式に出ていません）。2社で表記が違うため（バンダイ「12月第3週より順次」、タカラトミーアーツ「12月21日週発売」）、当サイトでは月曜始まりの週にそろえて並べ、公式の表記もそのまま併記しています。",
+  "記録しているのは、シリーズ名・メーカー・税込価格・発売週・全◯種・対象年齢・JANコード／品番・公式ページへのリンクだけです。公式の説明文と画像は載せていません。アイコンは当サイトが用意したもので、商品の画像ではありません。",
+  "発売時期は地域や店舗によって異なり、延期や変更もあります。最新の情報は必ず公式サイトでご確認ください。"
+ ]
+}

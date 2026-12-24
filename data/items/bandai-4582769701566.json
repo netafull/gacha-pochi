@@ -1,0 +1,42 @@
+{
+ "id": "bandai-4582769701566",
+ "maker": "bandai",
+ "code": "4582769701566",
+ "jan": "4582769701566",
+ "name": "【ジャンボカードダス/フラットガシャポン】機動戦士ガンダムSEED FREEDOM クリアビジュアルポスター２",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769701566000",
+ "price": 200,
+ "category": "フラット",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2024-06",
+   "label": "6月第4週より順次",
+   "week": "2024-06-17",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  },
+  {
+   "ym": "2025-01",
+   "label": "1月第3週より順次",
+   "week": "2025-01-13",
+   "tbd": false,
+   "resale": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

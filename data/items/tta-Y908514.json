@@ -1,0 +1,32 @@
+{
+ "id": "tta-Y908514",
+ "maker": "tta",
+ "code": "Y908514",
+ "jan": "4904790908514",
+ "name": "LE SSERAFIM × KUROMI フィギュアマスコット",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908514",
+ "price": 500,
+ "category": null,
+ "types": "全5種",
+ "types_count": 5,
+ "age": null,
+ "detail_on": "2026-12-24",
+ "detail_release_text": "2026年12月（12月28日週発売）",
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-12",
+   "label": "12月28日週発売",
+   "week": "2026-12-28",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

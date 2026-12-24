@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4570118210500",
+ "maker": "bandai",
+ "code": "4570118210500",
+ "jan": "4570118210500",
+ "name": "クレヨンしんちゃん ぷくっとリング2",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118210500000",
+ "price": 200,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2024-06",
+   "label": "6月第2週より順次",
+   "week": "2024-06-03",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

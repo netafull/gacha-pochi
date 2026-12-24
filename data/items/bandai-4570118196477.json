@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4570118196477",
+ "maker": "bandai",
+ "code": "4570118196477",
+ "jan": "4570118196477",
+ "name": "HG ゴジラxコング 新たなる帝国",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118196477000",
+ "price": 500,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2024-09",
+   "label": "9月第4週より順次",
+   "week": "2024-09-23",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

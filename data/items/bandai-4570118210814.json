@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4570118210814",
+ "maker": "bandai",
+ "code": "4570118210814",
+ "jan": "4570118210814",
+ "name": "【フラットガシャポン】最強ジャンプ２０２４年３月特大号 最強ガシャステーション特製 劇場版ハイキュー!! ゴミ捨て場の決戦 応援グッズ",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118210814000",
+ "price": 500,
+ "category": "フラット",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2024-02",
+   "label": "2月第1週より順次",
+   "week": "2024-01-29",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

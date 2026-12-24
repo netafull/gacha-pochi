@@ -1,0 +1,42 @@
+{
+ "id": "bandai-4549660972891",
+ "maker": "bandai",
+ "code": "4549660972891",
+ "jan": "4549660972891",
+ "name": "牛乳石鹸ミニチュアチャーム",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4549660972891000",
+ "price": 300,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2023-11",
+   "label": "11月第3週より順次",
+   "week": "2023-11-13",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  },
+  {
+   "ym": "2024-05",
+   "label": "5月第3週より順次",
+   "week": "2024-05-13",
+   "tbd": false,
+   "resale": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

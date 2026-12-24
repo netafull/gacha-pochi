@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582769739415",
+ "maker": "bandai",
+ "code": "4582769739415",
+ "jan": "4582769739415",
+ "name": "MOOMIN ジェムリーズ",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769739415000",
+ "price": 400,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2024-11",
+   "label": "11月第4週より順次",
+   "week": "2024-11-18",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

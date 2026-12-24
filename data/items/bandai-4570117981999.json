@@ -1,0 +1,42 @@
+{
+ "id": "bandai-4570117981999",
+ "maker": "bandai",
+ "code": "4570117981999",
+ "jan": "4570117981999",
+ "name": "Lipton Tea miniature charm-リプトンティーミニチュアチャーム-３～New line up ver.～",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570117981999000",
+ "price": 200,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2023-04",
+   "label": "4月第3週より順次",
+   "week": "2023-04-10",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  },
+  {
+   "ym": "2024-05",
+   "label": "5月第2週より順次",
+   "week": "2024-05-06",
+   "tbd": false,
+   "resale": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "tta-Y901560",
+ "maker": "tta",
+ "code": "Y901560",
+ "jan": null,
+ "name": "ミニオンズ Belloworld 世界の旅フィギュア2",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901560",
+ "price": null,
+ "category": null,
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-07",
+   "label": "7月13日週発売",
+   "week": "2026-07-13",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582770122213",
+ "maker": "bandai",
+ "code": "4582770122213",
+ "jan": "4582770122213",
+ "name": "【ガシャポンバンダイオフィシャルショップ限定】HGドラゴンボール03 DAIMA SPECIAL EDITION",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582770122213000",
+ "price": 500,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-10",
+   "label": "10月第1週より順次",
+   "week": "2026-09-28",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

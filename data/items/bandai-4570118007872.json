@@ -1,0 +1,42 @@
+{
+ "id": "bandai-4570118007872",
+ "maker": "bandai",
+ "code": "4570118007872",
+ "jan": "4570118007872",
+ "name": "ハリー・ポッター ミニチュアコレクション2",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118007872000",
+ "price": 500,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2023-12",
+   "label": "12月第4週より順次",
+   "week": "2023-12-18",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  },
+  {
+   "ym": "2024-07",
+   "label": "7月第4週より順次",
+   "week": "2024-07-22",
+   "tbd": false,
+   "resale": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

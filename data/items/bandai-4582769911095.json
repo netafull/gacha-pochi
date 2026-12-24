@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582769911095",
+ "maker": "bandai",
+ "code": "4582769911095",
+ "jan": "4582769911095",
+ "name": "【箱売】機動戦士ガンダム MSメカニカルバストDX ユニコーンガンダム2号機 バンシィ",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769911095000",
+ "price": 880,
+ "category": "その他",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-08",
+   "label": "8月第5週より順次",
+   "week": "2026-08-24",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

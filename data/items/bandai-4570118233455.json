@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4570118233455",
+ "maker": "bandai",
+ "code": "4570118233455",
+ "jan": "4570118233455",
+ "name": "Kiramune あそーとコレクション～15th Anniversary～vol.1",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118233455000",
+ "price": 500,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2024-11",
+   "label": "11月第4週より順次",
+   "week": "2024-11-18",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

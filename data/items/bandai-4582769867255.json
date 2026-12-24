@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582769867255",
+ "maker": "bandai",
+ "code": "4582769867255",
+ "jan": "4582769867255",
+ "name": "【CAP'in GALLERY】かえちゃんふぃぎゅあ designed by 田中かえ",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769867255000",
+ "price": 500,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-10",
+   "label": "10月第4週より順次",
+   "week": "2026-10-19",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

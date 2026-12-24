@@ -1,0 +1,32 @@
+{
+ "id": "tta-Y093029",
+ "maker": "tta",
+ "code": "Y093029",
+ "jan": null,
+ "name": "カプセルプラレール 最高速度いちばん列車大集合編",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y093029",
+ "price": null,
+ "category": null,
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-04",
+   "label": "4月13日週発売",
+   "week": "2026-04-13",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

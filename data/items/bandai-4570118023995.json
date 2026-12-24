@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4570118023995",
+ "maker": "bandai",
+ "code": "4570118023995",
+ "jan": "4570118023995",
+ "name": "サンリオキャラクターズ いちごフレンズPart.4",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118023995000",
+ "price": 500,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2024-05",
+   "label": "5月第3週より順次",
+   "week": "2024-05-13",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}

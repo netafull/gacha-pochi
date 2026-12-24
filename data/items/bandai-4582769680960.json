@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582769680960",
+ "maker": "bandai",
+ "code": "4582769680960",
+ "jan": "4582769680960",
+ "name": "機動戦士ガンダム CAPSULE ACTION RX-78-2ガンダム～GUNDAM BASE LIMITED ver.～",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582769680960000",
+ "price": 1500,
+ "category": "プレミアム",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2024-08",
+   "label": "8月第2週より順次",
+   "week": "2024-08-05",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "history": []
+}
