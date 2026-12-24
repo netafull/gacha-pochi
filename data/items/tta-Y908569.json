@@ -1,0 +1,32 @@
+{
+ "id": "tta-Y908569",
+ "maker": "tta",
+ "code": "Y908569",
+ "jan": "4904790908569",
+ "name": "BUTTER Family めじるしガチャマスコット",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908569",
+ "price": 300,
+ "category": null,
+ "types": "全5種",
+ "types_count": 5,
+ "age": null,
+ "detail_on": "2026-12-25",
+ "detail_release_text": "2027年1月",
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2027-01",
+   "label": null,
+   "week": null,
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-25",
+ "initial": false,
+ "history": []
+}

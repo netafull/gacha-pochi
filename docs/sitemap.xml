@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://gacha.netaful.jp/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://gacha.netaful.jp/week/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://gacha.netaful.jp/archive/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://gacha.netaful.jp/maker/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://gacha.netaful.jp/price/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://gacha.netaful.jp/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://gacha.netaful.jp/week/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://gacha.netaful.jp/archive/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://gacha.netaful.jp/maker/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://gacha.netaful.jp/price/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://gacha.netaful.jp/search/</loc></url>
 <url><loc>https://gacha.netaful.jp/about/</loc></url>
 <url><loc>https://gacha.netaful.jp/week/2027-01-04/</loc><lastmod>2026-12-24</lastmod></url>
@@ -213,7 +213,7 @@
 <url><loc>https://gacha.netaful.jp/week/2023-01-09/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/week/2023-01-02/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/archive/2027-02/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://gacha.netaful.jp/archive/2027-01/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://gacha.netaful.jp/archive/2027-01/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://gacha.netaful.jp/archive/2026-12/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/archive/2026-11/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/archive/2026-10/</loc><lastmod>2026-12-24</lastmod></url>
@@ -313,8 +313,8 @@
 <url><loc>https://gacha.netaful.jp/maker/bandai/2023-03/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/maker/bandai/2023-02/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/maker/bandai/2023-01/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://gacha.netaful.jp/maker/tta/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://gacha.netaful.jp/maker/tta/2027-01/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://gacha.netaful.jp/maker/tta/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://gacha.netaful.jp/maker/tta/2027-01/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://gacha.netaful.jp/maker/tta/2026-12/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/maker/tta/2026-11/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/maker/tta/2026-10/</loc><lastmod>2026-12-24</lastmod></url>
@@ -352,14 +352,17 @@
 <url><loc>https://gacha.netaful.jp/maker/tta/2024-02/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/maker/tta/2024-01/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/price/200/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://gacha.netaful.jp/price/300/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://gacha.netaful.jp/price/400/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://gacha.netaful.jp/price/500/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://gacha.netaful.jp/price/300/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://gacha.netaful.jp/price/400/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://gacha.netaful.jp/price/500/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://gacha.netaful.jp/price/600/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/items/bandai-4582770095005/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/items/bandai-4582770068238/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/items/bandai-4570118186362/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://gacha.netaful.jp/items/tta-Y910715/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://gacha.netaful.jp/items/tta-Y901690/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://gacha.netaful.jp/items/tta-Y909344/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://gacha.netaful.jp/items/tta-Y903670/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://gacha.netaful.jp/items/tta-Y907777/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/items/tta-Y909801/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/items/tta-Y909337/</loc><lastmod>2026-12-24</lastmod></url>
@@ -369,6 +372,8 @@
 <url><loc>https://gacha.netaful.jp/items/tta-Y910524/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/items/tta-Y910531/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/items/tta-Y912009/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://gacha.netaful.jp/items/tta-Y906152/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://gacha.netaful.jp/items/tta-Y908569/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://gacha.netaful.jp/items/bandai-4582770071368/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/items/bandai-4582770069037/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://gacha.netaful.jp/items/bandai-4582770071412/</loc><lastmod>2026-12-24</lastmod></url>
