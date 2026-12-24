@@ -1,6 +1,6 @@
-:root { --bg: #f8f7f6; --card: #ffffff; --text: #1f1d1c; --muted: #67615d; --accent: #D84315; --line: #e6e1dd; }
+:root { --bg: #f8f7f6; --card: #ffffff; --text: #1f1d1c; --muted: #67615d; --accent: #4A770E; --line: #e6e1dd; }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #161312; --card: #201c1a; --text: #ece8e6; --muted: #a39b96; --line: #3a3330; --accent: #FFAB91; }
+  :root { --bg: #161312; --card: #201c1a; --text: #ece8e6; --muted: #a39b96; --line: #3a3330; --accent: #A9D65C; }
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: var(--bg); color: var(--text); font-family: "Hiragino Sans", "Noto Sans JP", sans-serif; line-height: 1.6; }
