@@ -99,6 +99,10 @@ class TestPages(GenBase):
         self.assertIn("12月21日週発売", page)
         self.assertIn("バンダイ 2件・タカラトミーアーツ 1件", page)
         self.assertIn('href="/week/2026-12-28/"', page)
+        # スマホ幅で横スクロールにならないよう、表ではなくトップと同じカードで出す(価格・種類数がカードに入る)
+        self.assertNotIn('<table class="list"', page)
+        self.assertIn('class="item"', page)
+        self.assertIn('<div class="price">400円・全6種</div>', page)
 
     def test_item_page_facts_only(self):
         self.build()

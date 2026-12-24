@@ -451,10 +451,10 @@ def render_card(item: dict, entry: dict | None = None) -> str:
 <div class="price">{esc(price_text(item))}{esc(types)}</div></div></a>"""
 
 
-def render_grid(pairs: list[tuple[dict, dict | None]]) -> str:
+def render_grid(pairs: list[tuple[dict, dict | None]], with_ads: bool = True) -> str:
     parts, ads = [], 0
     for i, (it, e) in enumerate(pairs):
-        if i and i % ADS_EVERY == 0 and ads < ADS_MAX_PER_GRID:
+        if with_ads and i and i % ADS_EVERY == 0 and ads < ADS_MAX_PER_GRID:
             slot = render_ad_slot()
             if slot:
                 parts.append(slot)
@@ -662,7 +662,9 @@ def render_week(mon: str, pairs: list, keys: list[str]) -> str:
     labels = sorted({e["label"] for _, e in pairs if e.get("label")})
     lead = ("・".join(f"{maker_name(m)} {per[m]}件" for m in MAKER_ORDER) + "。公式の表記: " + "、".join(labels)
             + "。発売は地域や店舗で前後します。")
-    body = nav + render_table(pairs) + nav
+    # スマホ幅で表がはみ出して価格・種類数が隠れたため、トップと同じカードにした(2026-12-24)。
+    # 表のときに無かった一覧内の広告枠は足さない(広告まわりは明示の依頼があるときだけ変える)。
+    body = nav + render_grid(pairs, with_ads=False) + nav
     crumbs = [("トップ", ""), ("週別", "week/"), (title, f"week/{mon}/")]
     return list_page(f"{title}（{rng}）発売のガチャ新作", f"{title}（{rng}）の新作 {len(pairs)}件",
                      f"{title}（{rng}）に発売予定のガチャ新作{len(pairs)}件。バンダイ・タカラトミーアーツの税込価格・種類数つき。",
