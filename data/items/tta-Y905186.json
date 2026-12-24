@@ -25,8 +25,21 @@
    "gone_since": null
   }
  ],
- "notices": [],
+ "notices": [
+  {
+   "title": "「ポケモン おうちで！りらくっしょんマスコット Part7」発売日延期のお知らせ",
+   "url": "https://www.takaratomy-arts.co.jp/info/info2611_001.html",
+   "first_seen": "2026-12-24"
+  }
+ ],
  "first_seen": "2026-12-24",
  "initial": true,
- "history": []
+ "history": [
+  {
+   "date": "2026-12-24",
+   "changes": [
+    "公式の延期のお知らせを確認"
+   ]
+  }
+ ]
 }
