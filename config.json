@@ -182,6 +182,11 @@
    "name": "100均ポチ",
    "desc": "ダイソーの新商品",
    "url": "https://100kin.netaful.jp/"
+  },
+  {
+   "name": "展覧会ポチ",
+   "desc": "展覧会の会期",
+   "url": "https://tenrankai.netaful.jp/"
   }
  ],
  "about": [
