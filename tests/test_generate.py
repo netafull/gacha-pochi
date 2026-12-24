@@ -149,12 +149,12 @@ class TestFeedAndMeta(GenBase):
         self.assertEqual(json.loads(self.read("feed.json"))["items"], [])
 
     def test_disclosure_and_tags_follow_config(self):
-        self.build()
+        self.build(ga_measurement_id="", adsense_client_id="", adsense_ad_slot="")
         top = self.read("index.html")
         self.assertNotIn("googletagmanager", top)
         self.assertNotIn("adsbygoogle", top)
         self.assertNotIn("Googleアナリティクス", top)
-        self.build(ga_measurement_id="G-TEST")
+        self.build(ga_measurement_id="G-TEST", adsense_client_id="", adsense_ad_slot="")
         top = self.read("index.html")
         self.assertIn("gtag/js?id=G-TEST", top)
         self.assertIn("Googleアナリティクス（Cookie）を利用しています。", top)
