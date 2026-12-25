@@ -16,17 +16,24 @@
  "schedule": [
   {
    "ym": "2027-01",
-   "label": null,
+   "label": "1月発売予定",
    "week": null,
-   "tbd": false,
+   "tbd": true,
    "resale": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "gone_since": null
   }
  ],
  "notices": [],
  "first_seen": "2026-12-25",
  "initial": false,
- "history": []
+ "history": [
+  {
+   "date": "2026-12-26",
+   "changes": [
+    "発売週の変更（2027年1月）: 週の記載なし → 1月発売予定"
+   ]
+  }
+ ]
 }

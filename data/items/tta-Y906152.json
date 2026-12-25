@@ -22,11 +22,18 @@
    "resale": false,
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
-   "gone_since": null
+   "gone_since": "2026-12-26"
   }
  ],
  "notices": [],
  "first_seen": "2026-12-25",
  "initial": false,
- "history": []
+ "history": [
+  {
+   "date": "2026-12-26",
+   "changes": [
+    "公式スケジュールの2027年1月（1月発売予定）から外れた"
+   ]
+  }
+ ]
 }

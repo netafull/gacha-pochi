@@ -16,17 +16,24 @@
  "schedule": [
   {
    "ym": "2026-12",
-   "label": "未定",
-   "week": null,
-   "tbd": true,
+   "label": "12月第4週より順次",
+   "week": "2026-12-21",
+   "tbd": false,
    "resale": false,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "gone_since": null
   }
  ],
  "notices": [],
  "first_seen": "2026-12-24",
  "initial": true,
- "history": []
+ "history": [
+  {
+   "date": "2026-12-26",
+   "changes": [
+    "発売週の変更（2026年12月）: 未定 → 12月第4週より順次"
+   ]
+  }
+ ]
 }

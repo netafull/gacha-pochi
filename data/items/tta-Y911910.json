@@ -1,0 +1,32 @@
+{
+ "id": "tta-Y911910",
+ "maker": "tta",
+ "code": "Y911910",
+ "jan": "4904790911910",
+ "name": "スタジオUG にしむらゆうじ めじるしガチャマスコット",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911910",
+ "price": 300,
+ "category": null,
+ "types": "全8種",
+ "types_count": 8,
+ "age": null,
+ "detail_on": "2026-12-26",
+ "detail_release_text": "2027年1月（予定）",
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2027-01",
+   "label": "1月発売予定",
+   "week": null,
+   "tbd": true,
+   "resale": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-26",
+ "initial": false,
+ "history": []
+}

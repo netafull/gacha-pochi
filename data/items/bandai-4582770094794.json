@@ -22,11 +22,29 @@
    "resale": false,
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24",
+   "gone_since": "2026-12-26"
+  },
+  {
+   "ym": "2027-02",
+   "label": "未定",
+   "week": null,
+   "tbd": true,
+   "resale": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
    "gone_since": null
   }
  ],
  "notices": [],
  "first_seen": "2026-12-24",
  "initial": true,
- "history": []
+ "history": [
+  {
+   "date": "2026-12-26",
+   "changes": [
+    "公式スケジュールの2026年12月（12月第4週より順次）から外れた",
+    "公式スケジュールの2027年2月（未定）に掲載"
+   ]
+  }
+ ]
 }
