@@ -218,6 +218,14 @@ table.list a { color: var(--accent); text-decoration: none; }
 .detail ul.note { padding-left: 1.2em; }
 .detail a { color: var(--accent); }
 .detail .tablewrap { border: 0; border-radius: 0; }
+ul.rel { list-style: none; display: grid; gap: 4px 16px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  font-size: 13px; margin-top: 6px; }
+ul.rel a { color: var(--accent); text-decoration: none; }
+ul.rel .n { color: var(--muted); font-size: 12px; margin-left: 4px; }
+ul.links { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+ul.links a { display: inline-block; text-decoration: none; padding: 5px 10px; background: var(--card); border: 1px solid var(--line);
+  border-radius: 8px; font-size: 13px; }
+ul.links a:hover { border-color: var(--accent); }
 .official { display: inline-block; margin-top: 12px; padding: 8px 16px; border-radius: 8px; border: 1px solid var(--accent);
   text-decoration: none; font-size: 14px; }
 .weeknav { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; margin: 10px 0; }
@@ -497,6 +505,62 @@ def month_pairs(items: list[dict]) -> dict[str, list[tuple[dict, dict]]]:
     return out
 
 
+RELATED_MAX = 8
+
+
+def unweek_pools(items: list[dict]) -> dict[tuple, list[tuple[dict, dict]]]:
+    """週の無い掲載(週未定・週の記載なし)の関連用の束: (メーカー, 月, 未定か) → [(商品, 掲載)](名前順)。"""
+    out: dict[tuple, list] = defaultdict(list)
+    for it in items:
+        for e in live_entries(it):
+            if not e.get("week"):
+                out[(it["maker"], e["ym"], bool(e.get("tbd")))].append((it, e))
+    for k in out:
+        out[k].sort(key=lambda p: p[0]["name"])
+    return out
+
+
+def neighbors(pool: list[tuple[dict, dict]], item: dict, n: int = RELATED_MAX) -> list[tuple[dict, dict]]:
+    """束の中で item の次から順に n 件(末尾まで行ったら先頭へ戻る)。決まった数件だけにリンクが集まらないよう、
+    並びの隣どうしを結ぶ。同じ商品は除く。"""
+    ids = [p[0]["id"] for p in pool]
+    start = ids.index(item["id"]) + 1 if item["id"] in ids else 0
+    out, seen = [], {item["id"]}
+    for i in range(len(pool)):
+        p = pool[(start + i) % len(pool)]
+        if p[0]["id"] in seen:
+            continue
+        seen.add(p[0]["id"])
+        out.append(p)
+        if len(out) >= n:
+            break
+    return out
+
+
+def week_list_text(mon: str) -> str:
+    return f"{weeks.week_title(mon)}発売のガチャ新作"
+
+
+def month_list_text(ym: str) -> str:
+    return f"{ym_label(ym)}発売のガチャ新作"
+
+
+def maker_month_text(m: str, ym: str) -> str:
+    return f"{maker_name(m)} {ym_label(ym)}発売の{maker_cfg(m)['brand']}"
+
+
+def link_list(links: list[tuple[str, str]]) -> str:
+    """[(パス, アンカーテキスト)] → 一覧ページへの導線(パスはサイト内の相対、先頭の / は付ける)。"""
+    return '<ul class="links">' + "".join(f'<li><a href="/{esc(p)}">{esc(t)}</a></li>' for p, t in links) + "</ul>"
+
+
+def month_nav(prev_href: str | None, prev_text: str, next_href: str | None, next_text: str) -> str:
+    return ('<div class="weeknav">'
+            + (f'<a href="{esc(prev_href)}">← {esc(prev_text)}</a>' if prev_href else "<span></span>")
+            + (f'<a href="{esc(next_href)}">{esc(next_text)} →</a>' if next_href else "<span></span>")
+            + "</div>")
+
+
 def group_by_week(pairs: list[tuple[dict, dict]]) -> list[tuple[str, list]]:
     """月のページ用: 週ごとの見出し(週未定・週の記載なしは最後)。"""
     g: dict[str, list] = defaultdict(list)
@@ -614,7 +678,7 @@ def render_top(items: list[dict], today: datetime.date, now: datetime.datetime, 
         pairs = wp.get(mon, [])
         body.append(f'<h2>{head}：{esc(weeks.week_title(mon))}（{esc(weeks.week_range_label(mon))}）{len(pairs)}件</h2>')
         body.append(render_grid(pairs) if pairs else '<p class="empty">この週の発売予定は、公式のスケジュールにまだ載っていません（0件）。</p>')
-        body.append(f'<p class="more"><a href="/week/{mon}/">この週の一覧ページ</a></p>')
+        body.append(f'<p class="more"><a href="/week/{mon}/">{esc(week_list_text(mon))}の一覧（{len(pairs)}件）</a></p>')
     fresh = new_items(items, today, int(CONFIG.get("top_new_days", 7)))[:int(CONFIG.get("top_new_max", 60))]
     body.append(f'<h2>新着（公式スケジュールに新しく載ったもの・{int(CONFIG.get("top_new_days", 7))}日以内）</h2>')
     body.append(render_grid([(it, None) for it in fresh]) if fresh
@@ -625,6 +689,10 @@ def render_top(items: list[dict], today: datetime.date, now: datetime.datetime, 
         body.append(f'<h2>発売週がまだ決まっていないもの（{len(tbd)}件）</h2>'
                     '<p class="lead">公式の表記が「未定」、または月だけの予定のもの。週が決まると週別の一覧に移ります。</p>')
         body.append(render_table(tbd))
+    months = sorted({e["ym"] for it in items for e in it.get("schedule") or []})
+    month_links = [(f"archive/{k}/", month_list_text(k)) for k in months if k >= cur_ym][:3]
+    maker_links = [(f"maker/{m}/", f"{maker_name(m)}（{maker_cfg(m)['brand']}）の新作") for m in MAKER_ORDER]
+    body.append('<h2>一覧から探す</h2>' + link_list(month_links + maker_links))
     body.append('<p class="more"><a href="/week/">週別の一覧</a> ｜ <a href="/archive/">月別</a> ｜ '
                 '<a href="/maker/">メーカー別</a> ｜ <a href="/price/">価格帯別</a></p>')
     body.append(render_about_block())
@@ -643,9 +711,11 @@ def render_week_index(wp: dict, today: datetime.date) -> str:
             f'<span class="n">{len(wp[k])}件</span></a>' for k in by_year[y])
         parts.append(f'<h2>{y}年</h2><div class="monthlist">{links}</div>')
     crumbs = [("トップ", ""), ("週別", "week/")]
-    return list_page("週別の一覧", "発売週別の一覧", "バンダイとタカラトミーアーツのガチャ新作を、発売週（月曜始まり）ごとにまとめた一覧。",
+    keys = sorted(wp)
+    span = (f"{len(keys):,}週分（{weeks.week_title(keys[0])}〜{weeks.week_title(keys[-1])}）。" if keys else "")
+    return list_page("週別のガチャ新作一覧", "発売週別のガチャ新作一覧", "バンダイとタカラトミーアーツのガチャ新作を、発売週（月曜始まり）ごとにまとめた一覧。",
                      "week/", crumbs, "\n".join(parts),
-                     lead="公式の発売週を月曜始まりの週にそろえています（換算の前提は「このサイトについて」）。週の記載が無いもの・未定のものは月別の一覧に出ます。")
+                     lead=span + "公式の発売週を月曜始まりの週にそろえています（換算の前提は「このサイトについて」）。週の記載が無いもの・未定のものは月別の一覧に出ます。")
 
 
 def render_week(mon: str, pairs: list, keys: list[str]) -> str:
@@ -664,9 +734,14 @@ def render_week(mon: str, pairs: list, keys: list[str]) -> str:
             + "。発売は地域や店舗で前後します。")
     # スマホ幅で表がはみ出して価格・種類数が隠れたため、トップと同じカードにした(2026-12-24)。
     # 表のときに無かった一覧内の広告枠は足さない(広告まわりは明示の依頼があるときだけ変える)。
-    body = nav + render_grid(pairs, with_ads=False) + nav
+    # この週が載っている公式の月(月またぎ・2社の表記の違いで2か月になることがある)の一覧へ
+    yms = sorted({e["ym"] for _, e in pairs})
+    links = [(f"archive/{ym}/", month_list_text(ym)) for ym in yms]
+    links += [(f"maker/{m}/{ym}/", maker_month_text(m, ym)) for ym in yms for m in MAKER_ORDER
+              if any(it["maker"] == m and e["ym"] == ym for it, e in pairs)]
+    body = nav + render_grid(pairs, with_ads=False) + nav + "<h2>この週を含む月の一覧</h2>" + link_list(links)
     crumbs = [("トップ", ""), ("週別", "week/"), (title, f"week/{mon}/")]
-    return list_page(f"{title}（{rng}）発売のガチャ新作", f"{title}（{rng}）の新作 {len(pairs)}件",
+    return list_page(f"{title}（{rng}）発売のガチャ新作", f"{title}（{rng}）発売のガチャ新作（{len(pairs)}件）",
                      f"{title}（{rng}）に発売予定のガチャ新作{len(pairs)}件。バンダイ・タカラトミーアーツの税込価格・種類数つき。",
                      f"week/{mon}/", crumbs, body, lead=lead)
 
@@ -680,23 +755,38 @@ def render_archive_index(mp: dict) -> str:
         links = "\n".join(f'<a href="/archive/{k}/">{int(k[5:])}月<span class="n">{len(mp[k])}件</span></a>' for k in by_year[y])
         parts.append(f'<h2>{y}年</h2><div class="monthlist">{links}</div>')
     crumbs = [("トップ", ""), ("月別", "archive/")]
-    return list_page("月別の一覧", "発売月別の一覧", "バンダイとタカラトミーアーツのガチャ新作を、公式の発売スケジュールの月ごとにまとめた一覧。",
+    keys = sorted(mp)
+    span = f"{len(keys):,}か月分（{ym_label(keys[0])}〜{ym_label(keys[-1])}）。" if keys else ""
+    return list_page("月別のガチャ新作一覧", "発売月別のガチャ新作一覧", "バンダイとタカラトミーアーツのガチャ新作を、公式の発売スケジュールの月ごとにまとめた一覧。",
                      "archive/", crumbs, "\n".join(parts),
-                     lead="公式の発売スケジュールの「月」で分けています。1つのシリーズが再入荷などで複数の月に載ることがあります。")
+                     lead=span + "公式の発売スケジュールの「月」で分けています。1つのシリーズが再入荷などで複数の月に載ることがあります。")
 
 
-def render_archive_month(ym: str, pairs: list) -> str:
+def render_archive_month(ym: str, pairs: list, keys: list[str] | None = None) -> str:
     label = ym_label(ym)
-    parts = []
-    for _, title, rows in group_by_week(pairs):
+    keys = keys or [ym]
+    i = keys.index(ym)
+    prev_k = keys[i - 1] if i > 0 else None
+    next_k = keys[i + 1] if i + 1 < len(keys) else None
+    nav = month_nav(f"/archive/{prev_k}/" if prev_k else None, ym_label(prev_k) if prev_k else "",
+                    f"/archive/{next_k}/" if next_k else None, ym_label(next_k) if next_k else "")
+    groups = group_by_week(pairs)
+    parts = [nav]
+    for _, title, rows in groups:
         parts.append(f'<h3 class="sub">{esc(title)}（{len(rows)}件）</h3>' + render_table(rows))
     per = {m: sum(1 for it, _ in pairs if it["maker"] == m) for m in MAKER_ORDER}
+    parts.append(nav)
+    parts.append("<h2>メーカー別に見る</h2>" + link_list([(f"maker/{m}/{ym}/", maker_month_text(m, ym))
+                                                         for m in MAKER_ORDER if per[m]]))
+    n_weeks = sum(1 for k, _, _ in groups if not k.startswith("~"))
+    lead = ("・".join(f"{maker_name(m)} {per[m]}件" for m in MAKER_ORDER)
+            + (f"。{n_weeks}つの発売週に分けています" if n_weeks else "")
+            + "。週は当サイトの換算（月曜始まり）で、公式の表記は表の左に出しています。")
     crumbs = [("トップ", ""), ("月別", "archive/"), (label, f"archive/{ym}/")]
-    return list_page(f"{label}発売のガチャ新作", f"{label}の発売スケジュール（{len(pairs)}件）",
+    return list_page(f"{label}発売のガチャ新作一覧（バンダイ・タカラトミーアーツ）", f"{label}発売のガチャ新作スケジュール（{len(pairs)}件）",
                      f"{label}に発売予定として公式スケジュールに載ったガチャ{len(pairs)}件（"
                      + "・".join(f"{maker_name(m)} {per[m]}件" for m in MAKER_ORDER) + "）。",
-                     f"archive/{ym}/", crumbs, "\n".join(parts),
-                     lead="・".join(f"{maker_name(m)} {per[m]}件" for m in MAKER_ORDER) + "。週は当サイトの換算（月曜始まり）で、公式の表記は表の左に出しています。")
+                     f"archive/{ym}/", crumbs, "\n".join(parts), lead=lead)
 
 
 def render_maker_index(items: list[dict]) -> str:
@@ -710,7 +800,7 @@ def render_maker_index(items: list[dict]) -> str:
                      f'<p class="lead">記録 {len(mine):,}シリーズ（公式スケジュールの{esc(rng)}）。出典: '
                      f'<a href="{esc(safe_http_url(c["source_url"]))}" target="_blank" rel="noopener">{esc(c["source_name"])}</a></p>')
     crumbs = [("トップ", ""), ("メーカー別", "maker/")]
-    return list_page("メーカー別の一覧", "メーカー別の一覧", "ガチャ新作をメーカー（バンダイ・タカラトミーアーツ）別にまとめた一覧。",
+    return list_page("メーカー別のガチャ新作一覧", "メーカー別のガチャ新作一覧", "ガチャ新作をメーカー（バンダイ・タカラトミーアーツ）別にまとめた一覧。",
                      "maker/", crumbs, "\n".join(parts))
 
 
@@ -734,15 +824,34 @@ def render_maker(m: str, items: list[dict]) -> str:
                      f"maker/{m}/", crumbs, body, lead=f"出典: {c['source_name']}（{c['company']}）。")
 
 
-def render_maker_month(m: str, ym: str, pairs: list) -> str:
+def render_maker_month(m: str, ym: str, pairs: list, keys: list[str] | None = None,
+                       other_months: dict[str, set[str]] | None = None) -> str:
     c = maker_cfg(m)
-    parts = []
-    for _, title, rows in group_by_week(pairs):
+    keys = keys or [ym]
+    i = keys.index(ym)
+    prev_k = keys[i - 1] if i > 0 else None
+    next_k = keys[i + 1] if i + 1 < len(keys) else None
+    nav = month_nav(f"/maker/{m}/{prev_k}/" if prev_k else None, f"{c['name']} {ym_label(prev_k)}" if prev_k else "",
+                    f"/maker/{m}/{next_k}/" if next_k else None, f"{c['name']} {ym_label(next_k)}" if next_k else "")
+    groups = group_by_week(pairs)
+    parts = [nav]
+    for _, title, rows in groups:
         parts.append(f'<h3 class="sub">{esc(title)}（{len(rows)}件）</h3>' + render_table(rows))
+    parts.append(nav)
+    links = [(f"archive/{ym}/", f"{month_list_text(ym)}（2社まとめて）")]
+    links += [(f"maker/{o}/{ym}/", maker_month_text(o, ym)) for o in MAKER_ORDER
+              if o != m and ym in (other_months or {}).get(o, set())]
+    links.append((f"maker/{m}/", f"{c['name']}（{c['brand']}）の新作一覧"))
+    parts.append("<h2>ほかの一覧</h2>" + link_list(links))
+    n_weeks = sum(1 for k, _, _ in groups if not k.startswith("~"))
+    lead = (f"{c['source_name']}の{ym_label(ym)}に載った{len(pairs)}件"
+            + (f"を、{n_weeks}つの発売週に分けています" if n_weeks else "")
+            + "。週は当サイトの換算（月曜始まり）で、公式の表記は表の左に出しています。")
     crumbs = [("トップ", ""), ("メーカー別", "maker/"), (c["name"], f"maker/{m}/"), (ym_label(ym), f"maker/{m}/{ym}/")]
-    return list_page(f"{c['name']} {ym_label(ym)}発売の{c['brand']}", f"{c['name']} {ym_label(ym)}の発売スケジュール（{len(pairs)}件）",
+    return list_page(f"{c['name']} {ym_label(ym)}発売の{c['brand']}新作一覧",
+                     f"{c['name']}（{c['brand']}）{ym_label(ym)}の発売スケジュール（{len(pairs)}件）",
                      f"{c['name']}の{c['brand']}、{ym_label(ym)}発売の{len(pairs)}件。税込価格・種類数つき。",
-                     f"maker/{m}/{ym}/", crumbs, "\n".join(parts))
+                     f"maker/{m}/{ym}/", crumbs, "\n".join(parts), lead=lead)
 
 
 def band_rows(items: list[dict]) -> dict[str, list[dict]]:
@@ -759,7 +868,7 @@ def render_price_index(items: list[dict], br: dict) -> str:
     links = "\n".join(f'<a href="/price/{b["slug"]}/">{esc(b["label"])}<span class="n">{len(br[b["slug"]]):,}件</span></a>'
                       for b in CONFIG["price_bands"])
     crumbs = [("トップ", ""), ("価格帯別", "price/")]
-    return list_page("価格帯別の一覧", "価格帯別の一覧（税込・1回の価格）", "ガチャ新作を1回の税込価格で分けた一覧。",
+    return list_page("価格帯別のガチャ新作一覧", "価格帯別のガチャ新作一覧（税込・1回の価格）", "ガチャ新作を1回の税込価格で分けた一覧。",
                      "price/", crumbs, f'<div class="monthlist">{links}</div>',
                      lead=(f"1回の税込価格で分けています。価格をまだ取得していないシリーズ（{unknown:,}件。主にタカラトミーアーツの過去分で、"
                            "価格が詳細ページにしか無いため）は価格帯に振り分けず、週別・月別・検索から探せます。"))
@@ -770,14 +879,55 @@ def render_price_band(band: dict, rows: list[dict]) -> str:
     crumbs = [("トップ", ""), ("価格帯別", "price/"), (band["label"], f"price/{band['slug']}/")]
     note = f"（{band['note']}）" if band.get("note") else ""
     body = (render_table([(it, None) for it in shown]) if shown else '<p class="empty">この価格帯のシリーズはまだありません。</p>')
-    lead = (f"発売の新しい順。全{len(rows):,}件のうち新しい{len(shown):,}件を表示しています。それより前は月別の一覧からどうぞ。"
-            if len(rows) > len(shown) else "発売の新しい順。")
-    return list_page(f"1回{band['label']}のガチャ新作", f"1回{band['label']}{note}のガチャ（{len(rows):,}件）",
+    per = {m: sum(1 for it in rows if it["maker"] == m) for m in MAKER_ORDER}
+    lead = ("・".join(f"{maker_name(m)} {per[m]:,}件" for m in MAKER_ORDER) + "。"
+            + (f"発売の新しい順。全{len(rows):,}件のうち新しい{len(shown):,}件を表示しています。それより前は月別の一覧からどうぞ。"
+               if len(rows) > len(shown) else "発売の新しい順。"))
+    others = [(f"price/{b['slug']}/", f"1回{b['label']}のガチャ") for b in CONFIG["price_bands"] if b["slug"] != band["slug"]]
+    body += "<h2>ほかの価格帯</h2>" + link_list(others)
+    return list_page(f"1回{band['label']}のガチャ新作一覧", f"1回{band['label']}{note}のガチャ新作（{len(rows):,}件）",
                      f"1回の税込価格が{band['label']}のガチャ新作の一覧。バンダイ・タカラトミーアーツ。",
                      f"price/{band['slug']}/", crumbs, body, lead=lead)
 
 
-def render_item_page(item: dict) -> str:
+def render_item_related(item: dict, e: dict, wp: dict | None, pools: dict | None) -> str:
+    """個別ページの下: 同じ週(週が無ければ同じメーカー・同じ月の週未定/週の記載なし)のほかのシリーズと、
+    この商品が入っている一覧(週・月・メーカーの月・価格帯・メーカー)への導線。"""
+    out = []
+    m = item["maker"]
+    if e.get("week") and e["week"] in (wp or {}):
+        pool = wp[e["week"]]
+        head = f"同じ週に発売のシリーズ（{weeks.week_title(e['week'])}）"
+        more = (f"week/{e['week']}/", f"{week_list_text(e['week'])} 全{len(pool)}件")
+    elif e and not e.get("week"):
+        pool = (pools or {}).get((m, e["ym"], bool(e.get("tbd"))), [])
+        kind = "週未定" if e.get("tbd") else "週の記載なし"
+        head = f"同じ月に載った{maker_name(m)}のシリーズ（{ym_label(e['ym'])}・{kind}）"
+        more = (f"maker/{m}/{e['ym']}/", maker_month_text(m, e["ym"]))
+    else:
+        pool, head, more = [], "", None
+    rel = neighbors(pool, item)
+    if rel:
+        lis = "".join(f'<li><a href="/{item_path(it)}">{esc(it["name"])}</a>'
+                      f'<span class="n">{esc(maker_name(it["maker"]))}・{esc(price_text(it))}</span></li>' for it, _ in rel)
+        out.append(f'<h2>{esc(head)}</h2><ul class="rel">{lis}</ul>')
+        if more and len(pool) - 1 > len(rel):
+            out.append(f'<p class="more"><a href="/{esc(more[0])}">{esc(more[1])}を見る</a></p>')
+    links = []
+    if e.get("week") and e["week"] in (wp or {}):  # 週のページは外れていない掲載がある週だけ作られる
+        links.append((f"week/{e['week']}/", week_list_text(e["week"])))
+    if e:
+        links.append((f"archive/{e['ym']}/", month_list_text(e["ym"])))
+        links.append((f"maker/{m}/{e['ym']}/", maker_month_text(m, e["ym"])))
+    b = band_of(item.get("price"))
+    if b:
+        links.append((f"price/{b['slug']}/", f"1回{b['label']}のガチャ新作"))
+    links.append((f"maker/{m}/", f"{maker_name(m)}（{maker_cfg(m)['brand']}）の新作一覧"))
+    out.append("<h2>このシリーズが載っている一覧</h2>" + link_list(links))
+    return '<section class="related">' + "\n".join(out) + "</section>"
+
+
+def render_item_page(item: dict, wp: dict | None = None, pools: dict | None = None) -> str:
     c = maker_cfg(item["maker"])
     e = primary_entry(item) or {}
     official = safe_http_url(item.get("link"))
@@ -826,13 +976,7 @@ def render_item_page(item: dict) -> str:
         parts.append(f'<a class="official" href="{esc(official)}" target="_blank" rel="noopener">公式サイトで見る（説明・画像・ラインナップ）</a>')
     parts.append('<p class="note">シリーズ名・価格・発売時期・種類数などは公式サイトの掲載から取り出した事実です。説明文と画像は公式サイトでご覧ください。'
                  '発売時期は地域や店舗によって異なります。</p></div>')
-    nav = []
-    if e.get("week"):
-        nav.append(f'<a href="/week/{e["week"]}/">{esc(weeks.week_title(e["week"]))}の新作一覧</a>')
-    if e:
-        nav.append(f'<a href="/maker/{item["maker"]}/{e["ym"]}/">{esc(c["name"])} {esc(ym_label(e["ym"]))}の一覧</a>')
-    if nav:
-        parts.append('<p class="more">' + " ｜ ".join(nav) + "</p>")
+    parts.append(render_item_related(item, e, wp, pools))
     desc = (f"{c['name']}の{c['brand']}「{item['name']}」。{release_short(item)}発売予定（公式: {e.get('label') or '週の記載なし'}）。"
             f"{price_text(item)}" + (f"・{item['types']}" if item.get("types") else "") + "。")
     return page_shell(f"{item['name']}（{c['name']}・{release_short(item)}）", desc[:160], "\n".join(parts),
@@ -969,22 +1113,23 @@ def generate(data_dir: Path, docs_dir: Path, today: datetime.date, now: datetime
     for k in week_keys:
         write(DOCS / "week" / k / "index.html", render_week(k, wp[k], week_keys))
     write(DOCS / "archive" / "index.html", render_archive_index(mp))
+    month_keys = sorted(mp)
     for k, pairs in mp.items():
-        write(DOCS / "archive" / k / "index.html", render_archive_month(k, pairs))
+        write(DOCS / "archive" / k / "index.html", render_archive_month(k, pairs, month_keys))
     write(DOCS / "maker" / "index.html", render_maker_index(items))
-    maker_months: dict[str, set[str]] = {}
+    maker_mp = {m: month_pairs([it for it in items if it["maker"] == m]) for m in MAKER_ORDER}
+    maker_months: dict[str, set[str]] = {m: set(maker_mp[m]) for m in MAKER_ORDER}
     for m in MAKER_ORDER:
-        mine = [it for it in items if it["maker"] == m]
         write(DOCS / "maker" / m / "index.html", render_maker(m, items))
-        mmp = month_pairs(mine)
-        maker_months[m] = set(mmp)
-        for k, pairs in mmp.items():
-            write(DOCS / "maker" / m / k / "index.html", render_maker_month(m, k, pairs))
+        mkeys = sorted(maker_mp[m])
+        for k, pairs in maker_mp[m].items():
+            write(DOCS / "maker" / m / k / "index.html", render_maker_month(m, k, pairs, mkeys, maker_months))
     write(DOCS / "price" / "index.html", render_price_index(items, br))
     for b in CONFIG["price_bands"]:
         write(DOCS / "price" / b["slug"] / "index.html", render_price_band(b, br[b["slug"]]))
+    pools = unweek_pools(items)
     for it in items:
-        write(DOCS / item_path(it) / "index.html", render_item_page(it))
+        write(DOCS / item_path(it) / "index.html", render_item_page(it, wp, pools))
     write(DOCS / "search" / "index.html", render_search_page())
     write(DOCS / "about" / "index.html", render_about_page(items))
 

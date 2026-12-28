@@ -129,6 +129,78 @@ class TestPages(GenBase):
         self.assertIn("週の記載なし（古い形式の月）", self.read("archive/2025-01/index.html"))
 
 
+class TestInternalLinks(GenBase):
+    def read(self, rel):
+        # 広告IDがあると全リンクに data-google-vignette が入るので、比べる前に外す
+        return super().read(rel).replace('data-google-vignette="false" ', "")
+
+    def test_item_page_related_same_week(self):
+        self.build()
+        page = self.read(f"items/bandai-{JANS[1]}/index.html")
+        self.assertIn("同じ週に発売のシリーズ（2026年12月21日の週）", page)
+        rel = page[page.index('<section class="related">'):]
+        # 同じ週の他の2件にシリーズ名のリンク。自分自身は入れない
+        self.assertIn(f'<a href="/items/bandai-{JANS[2]}/">バンダイ今週プレミアム</a>', rel)
+        self.assertIn('<a href="/items/tta-Y1/">ポケモン 今週</a>', rel)
+        self.assertNotIn(f'href="/items/bandai-{JANS[1]}/"', rel)
+        # この商品が入っている一覧への導線(週・月・メーカーの月・価格帯・メーカー)
+        for href, text in (("/week/2026-12-21/", "2026年12月21日の週発売のガチャ新作"),
+                           ("/archive/2026-12/", "2026年12月発売のガチャ新作"),
+                           ("/maker/bandai/2026-12/", "バンダイ 2026年12月発売のガシャポン"),
+                           ("/price/400/", "1回400円のガチャ新作"),
+                           ("/maker/bandai/", "バンダイ（ガシャポン）の新作一覧")):
+            self.assertIn(f'<a href="{href}">{text}</a>', rel)
+
+    def test_item_page_related_without_week(self):
+        self.build()
+        # 古い形式(週の記載なし)・価格未取得: 同じ束に他が無いので関連リストは出さず、価格帯へのリンクも出さない
+        rel = self.read("items/tta-Y9/index.html")
+        rel = rel[rel.index('<section class="related">'):]
+        self.assertNotIn("同じ月に載った", rel)
+        self.assertNotIn("/price/", rel)
+        self.assertNotIn('href="/week/', rel)
+        self.assertIn('<a href="/maker/tta/2025-01/">タカラトミーアーツ 2025年1月発売のガチャ</a>', rel)
+
+    def test_neighbors_rotate_and_limit(self):
+        pool = [({"id": str(i)}, {}) for i in range(12)]
+        got = [p[0]["id"] for p in gs.neighbors(pool, {"id": "10"}, 4)]
+        self.assertEqual(got, ["11", "0", "1", "2"])
+        self.assertEqual([p[0]["id"] for p in gs.neighbors(pool, {"id": "x"}, 2)], ["0", "1"])
+
+    def test_list_headings_and_cross_links(self):
+        self.build()
+        week = self.read("week/2026-12-21/index.html")
+        self.assertIn('<h1 class="pt">2026年12月21日の週（12月21日〜27日）発売のガチャ新作（3件）</h1>', week)
+        self.assertIn('<a href="/archive/2026-12/">2026年12月発売のガチャ新作</a>', week)
+        self.assertIn('<a href="/maker/tta/2026-12/">タカラトミーアーツ 2026年12月発売のガチャ</a>', week)
+        month = self.read("archive/2026-12/index.html")
+        self.assertIn("<title>2026年12月発売のガチャ新作一覧（バンダイ・タカラトミーアーツ）｜ガチャポチ</title>", month)
+        self.assertIn('href="/archive/2027-01/">2027年1月 →</a>', month)
+        self.assertIn('<a href="/maker/bandai/2026-12/">', month)
+        mm = self.read("maker/bandai/2026-12/index.html")
+        self.assertIn("<title>バンダイ 2026年12月発売のガシャポン新作一覧｜ガチャポチ</title>", mm)
+        self.assertIn('<a href="/maker/tta/2026-12/">', mm)
+        self.assertIn('href="/maker/bandai/2027-01/">バンダイ 2027年1月 →</a>', mm)
+        # タカラトミーアーツには2027年1月が無いので、バンダイの2027年1月からはリンクしない
+        self.assertNotIn('href="/maker/tta/2027-01/"', self.read("maker/bandai/2027-01/index.html"))
+        self.assertIn("<title>週別のガチャ新作一覧｜ガチャポチ</title>", self.read("week/index.html"))
+        band = self.read("price/400/index.html")
+        self.assertIn("<title>1回400円のガチャ新作一覧｜ガチャポチ</title>", band)
+        self.assertIn('<a href="/price/300/">1回300円のガチャ</a>', band)
+        top = self.read("index.html")
+        self.assertIn('<a href="/week/2026-12-21/">2026年12月21日の週発売のガチャ新作の一覧（3件）</a>', top)
+        self.assertIn('<a href="/archive/2026-12/">2026年12月発売のガチャ新作</a>', top)
+
+    def test_no_broken_internal_links(self):
+        self.build()
+        import re as _re
+        for p in self.docs.rglob("*.html"):
+            for href in _re.findall(r'href="(/[^"#?\']*)"', p.read_text(encoding="utf-8")):
+                if href.endswith("/"):
+                    self.assertTrue((self.docs / href.lstrip("/") / "index.html").exists() or href == "/",
+                                    f"{p}: {href}")
+
+
 class TestFeedAndMeta(GenBase):
     def test_feed(self):
         self.build()
