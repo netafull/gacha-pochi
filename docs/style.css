@@ -62,6 +62,14 @@ table.list a { color: var(--accent); text-decoration: none; }
 .detail ul.note { padding-left: 1.2em; }
 .detail a { color: var(--accent); }
 .detail .tablewrap { border: 0; border-radius: 0; }
+ul.rel { list-style: none; display: grid; gap: 4px 16px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  font-size: 13px; margin-top: 6px; }
+ul.rel a { color: var(--accent); text-decoration: none; }
+ul.rel .n { color: var(--muted); font-size: 12px; margin-left: 4px; }
+ul.links { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+ul.links a { display: inline-block; text-decoration: none; padding: 5px 10px; background: var(--card); border: 1px solid var(--line);
+  border-radius: 8px; font-size: 13px; }
+ul.links a:hover { border-color: var(--accent); }
 .official { display: inline-block; margin-top: 12px; padding: 8px 16px; border-radius: 8px; border: 1px solid var(--accent);
   text-decoration: none; font-size: 14px; }
 .weeknav { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; margin: 10px 0; }

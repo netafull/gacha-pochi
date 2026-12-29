@@ -1,0 +1,32 @@
+{
+ "id": "tta-Y912467",
+ "maker": "tta",
+ "code": "Y912467",
+ "jan": "4904790912467",
+ "name": "ミスター＆ミセス・ポテトヘッド ぷっくりドロップ めじるしガチャマスコット",
+ "link": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912467",
+ "price": 300,
+ "category": null,
+ "types": "全6種",
+ "types_count": 6,
+ "age": null,
+ "detail_on": "2026-12-29",
+ "detail_release_text": "2026年12月（12月28日週発売）",
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2026-12",
+   "label": "12月28日週発売",
+   "week": "2026-12-28",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2026-12-29",
+ "initial": false,
+ "history": []
+}
