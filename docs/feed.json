@@ -3,7 +3,7 @@
  "site": "gacha",
  "site_name": "ガチャポチ",
  "site_url": "https://gacha.netaful.jp/",
- "generated": "2026-12-29T13:16:23+09:00",
+ "generated": "2026-12-30T07:51:04+09:00",
  "items": [
   {
    "id": "gacha:tta-Y908903",
@@ -77,72 +77,6 @@
    "url": "https://gacha.netaful.jp/items/tta-Y906909/",
    "date": "2026-12-29",
    "note": "12月28日の週発売・300円・全5種",
-   "brand": "タカラトミーアーツ",
-   "source": "gacha",
-   "source_name": "ガチャポチ",
-   "icon": "https://gacha.netaful.jp/icons/capsule/300.svg"
-  },
-  {
-   "id": "gacha:tta-Y914720",
-   "title": "TVアニメ『カリスマ』 ラバーキーホルダー",
-   "url": "https://gacha.netaful.jp/items/tta-Y914720/",
-   "date": "2026-12-26",
-   "note": "2027年2月発売・300円・全7種",
-   "brand": "タカラトミーアーツ",
-   "source": "gacha",
-   "source_name": "ガチャポチ",
-   "icon": "https://gacha.netaful.jp/icons/capsule/300.svg"
-  },
-  {
-   "id": "gacha:bandai-4582769867309",
-   "title": "パラッパラッパー めじるしアクセサリー",
-   "url": "https://gacha.netaful.jp/items/bandai-4582769867309/",
-   "date": "2026-12-26",
-   "note": "2027年2月・週未定発売・400円・全5種",
-   "brand": "バンダイ",
-   "source": "gacha",
-   "source_name": "ガチャポチ",
-   "icon": "https://gacha.netaful.jp/icons/capsule/400.svg"
-  },
-  {
-   "id": "gacha:tta-Y907883",
-   "title": "肩ズンFig. レミーのおいしいレストラン",
-   "url": "https://gacha.netaful.jp/items/tta-Y907883/",
-   "date": "2026-12-26",
-   "note": "2027年1月・週未定発売・400円・全4種",
-   "brand": "タカラトミーアーツ",
-   "source": "gacha",
-   "source_name": "ガチャポチ",
-   "icon": "https://gacha.netaful.jp/icons/capsule/400.svg"
-  },
-  {
-   "id": "gacha:tta-Y911910",
-   "title": "スタジオUG にしむらゆうじ めじるしガチャマスコット",
-   "url": "https://gacha.netaful.jp/items/tta-Y911910/",
-   "date": "2026-12-26",
-   "note": "2027年1月・週未定発売・300円・全8種",
-   "brand": "タカラトミーアーツ",
-   "source": "gacha",
-   "source_name": "ガチャポチ",
-   "icon": "https://gacha.netaful.jp/icons/capsule/300.svg"
-  },
-  {
-   "id": "gacha:tta-Y912689",
-   "title": "ぐ～チョコランタン もふもふポーシェット",
-   "url": "https://gacha.netaful.jp/items/tta-Y912689/",
-   "date": "2026-12-26",
-   "note": "2027年1月・週未定発売・500円・全5種",
-   "brand": "タカラトミーアーツ",
-   "source": "gacha",
-   "source_name": "ガチャポチ",
-   "icon": "https://gacha.netaful.jp/icons/capsule/500.svg"
-  },
-  {
-   "id": "gacha:tta-Y907791",
-   "title": "DROP KEY",
-   "url": "https://gacha.netaful.jp/items/tta-Y907791/",
-   "date": "2026-12-26",
-   "note": "2027年1月・週未定発売・300円・全5種",
    "brand": "タカラトミーアーツ",
    "source": "gacha",
    "source_name": "ガチャポチ",
