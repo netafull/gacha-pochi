@@ -271,12 +271,24 @@ class TestGuards(Base):
         self.assertEqual(sorted(r["months"]), ["bandai:2026-12:4", "tta:2026-12:4"])
 
     def test_future_month_emptied_aborts(self):
+        # 記録済みが month_drop_min 件以上あるのに0件: 読み取りの崩れを疑って止める
         nxt = bandai_month("2027-01", [(hf.BANDAI_TBD, [(JANS[4], "E", "300")])])
         self.run_with(self.base_lists({("bandai", "2027-01"): nxt}))
         before = self.snapshot()
-        with self.assertRaises(crawl.CrawlAbort):
+        with mock.patch.dict(CFG, {"month_drop_min": 1}), self.assertRaises(crawl.CrawlAbort):
             self.run_with(self.base_lists({("bandai", "2027-01"): bandai_month("2027-01", [])}), day=DAY + datetime.timedelta(days=1))
         self.assertEqual(self.snapshot(), before)
+
+    def test_future_month_few_items_emptied_marks_gone(self):
+        # 先出しの数件が取り下げられて0件になっただけなら止めない(2026-12-29 タカラトミーアーツの2027年2月)
+        nxt = tta_month("2027-01", [("", [("Y9", "先出しの品")])])
+        self.run_with(self.base_lists({("tta", "2027-01"): nxt}), details={**default_details(), "Y9": default_details()["Y2"]})
+        empty = self.base_lists({("tta", "2027-01"): tta_month("2027-01", [])})
+        day = DAY + datetime.timedelta(days=1)
+        r, _ = self.run_with(empty, day=day)
+        self.assertEqual(r["gone"], ["tta-Y9"])
+        r, _ = self.run_with(empty, day=day + datetime.timedelta(days=1))
+        self.assertEqual(r["gone"], [])
 
     def test_single_detail_failure_does_not_stop(self):
         details = default_details()

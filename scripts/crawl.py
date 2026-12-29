@@ -200,9 +200,11 @@ def check_month(maker: str, ym: str, parsed: dict, items: dict, cfg: dict, requi
             raise CrawlAbort(f"{MAKER_NAME[maker]} {ym_label(ym)}の一覧が0件です")
         known_future = sum(1 for it in items.values() if it["maker"] == maker
                            for e in it.get("schedule") or [] if e["ym"] == ym and not e.get("gone_since"))
-        if known_future:
+        if known_future >= int(cfg.get("month_drop_min", 20)):
             raise CrawlAbort(f"{MAKER_NAME[maker]} {ym_label(ym)}の一覧が0件になりました(記録済み{known_future}件)")
-        return False
+        # 先の月は1〜数件だけ先出しされ、取り下げで0件になることがある(2026-12-29 タカラトミーアーツの2027年2月、1件→0件)。
+        # 少ないときは止めずに反映し、記録済みの分は「公式スケジュールから外れた」にする。記録も無ければ未公開として飛ばす
+        return known_future > 0
     if len(cards) > int(cfg.get("max_month_items", 400)):
         raise CrawlAbort(f"{MAKER_NAME[maker]} {ym_label(ym)}の件数が多すぎます({len(cards)}件)")
     known = sum(1 for it in items.values() if it["maker"] == maker
