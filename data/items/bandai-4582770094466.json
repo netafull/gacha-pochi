@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582770094466",
+ "maker": "bandai",
+ "code": "4582770094466",
+ "jan": "4582770094466",
+ "name": "“ディズニーキャラクター” Chocolate Doll",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582770094466000",
+ "price": 400,
+ "category": "ガシャポン",
+ "types": null,
+ "types_count": null,
+ "age": null,
+ "detail_on": null,
+ "detail_release_text": null,
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2027-01",
+   "label": "1月第5週より順次",
+   "week": "2027-01-25",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2027-01-02",
+ "initial": false,
+ "history": []
+}

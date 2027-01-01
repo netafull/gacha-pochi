@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4570118187024",
+ "maker": "bandai",
+ "code": "4570118187024",
+ "jan": "4570118187024",
+ "name": "カラフルピーチ 手作りチョコチャーム",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4570118187024000",
+ "price": 300,
+ "category": "ガシャポン",
+ "types": "全11種",
+ "types_count": 11,
+ "age": "6才以上",
+ "detail_on": "2027-01-02",
+ "detail_release_text": "2027年1月 第3週",
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2027-01",
+   "label": "1月第3週より順次",
+   "week": "2027-01-11",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2027-01-02",
+ "initial": false,
+ "history": []
+}

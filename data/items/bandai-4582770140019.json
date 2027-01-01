@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582770140019",
+ "maker": "bandai",
+ "code": "4582770140019",
+ "jan": "4582770140019",
+ "name": "いれいすminini ぷっくりカラフルマルチチャーム",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582770140019000",
+ "price": 400,
+ "category": "ガシャポン",
+ "types": "全12種",
+ "types_count": 12,
+ "age": "15才以上",
+ "detail_on": "2027-01-02",
+ "detail_release_text": "2027年1月 第3週",
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2027-01",
+   "label": "1月第3週より順次",
+   "week": "2027-01-11",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2027-01-02",
+ "initial": false,
+ "history": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bandai-4582770094589",
+ "maker": "bandai",
+ "code": "4582770094589",
+ "jan": "4582770094589",
+ "name": "MOOMIN フロッキーマスコットチャーム",
+ "link": "https://gashapon.jp/products/detail.php?jan_code=4582770094589000",
+ "price": 400,
+ "category": "ガシャポン",
+ "types": "全5種",
+ "types_count": 5,
+ "age": "15才以上",
+ "detail_on": "2027-01-02",
+ "detail_release_text": "2027年1月 第4週",
+ "detail_fail": 0,
+ "schedule": [
+  {
+   "ym": "2027-01",
+   "label": "1月第4週より順次",
+   "week": "2027-01-18",
+   "tbd": false,
+   "resale": false,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "gone_since": null
+  }
+ ],
+ "notices": [],
+ "first_seen": "2027-01-02",
+ "initial": false,
+ "history": []
+}
